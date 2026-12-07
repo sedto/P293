@@ -1,1 +1,78 @@
+body
+{
+    background-color: #000000;
+    font-family: Ioveska Charon Mono, monospace;
+}
 
+h1,h2,h3,h4,h5,h6
+{
+    margin: 24.9px 0 30px 0;
+    color: #ffffff;
+}
+
+p
+{
+    font-size: 18px;
+    color: #cccccc;
+    margin: 30px 0 30px 0;
+    font-family: Ioveska Charon;
+}
+
+form p
+{
+    margin: 10px 0 20px 0;
+}
+
+a
+{
+    color: #cccccc;
+    text-decoration: none;
+}
+li
+{
+    list-style-type: none;
+}
+.logo img
+{
+    padding: 10px;
+}
+
+.header_links
+{
+    font-size: 18px;
+    margin: 40px 0 20px 0;
+    border-bottom: 2px solid #ffffff;
+    list-style-type:none;
+    display: block;
+    gap : 30px;
+    flex-wrap: nowrap;
+}
+
+.header_links ul
+{
+    display: flex;
+    align-items: center;
+    gap : 200px;
+    flex-wrap: nowrap;
+}
+
+.footer_links
+{
+    font-size: 18px;
+    margin: 20px 0 0 0;
+    border-top: 2px solid #ffffff;
+    list-style-type:none;
+    display: block;
+    gap : 30px;
+    flex-wrap: nowrap;
+}
+
+.footer_links ul
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap : 200px;
+    flex-wrap: nowrap;
+    padding: 0px;
+}
