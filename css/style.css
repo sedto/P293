@@ -56,6 +56,49 @@ li
     flex-wrap: nowrap;
 }
 
+.banner
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 40px 20px;
+    text-align: center;
+    background: radial-gradient(ellipse at center, #2b2b2b 0%, #151515 70%, #0a0a0a 100%);
+}
+
+.banner .banner_title
+{
+    font-family: "Iosevka Charon Mono", monospace;
+    font-size: 48px;
+    color: #e0e0e0;
+    margin: 0 0 30px 0;
+}
+
+.banner .banner_subtitle
+{
+    font-size: 24px;
+    color: #cccccc;
+    margin: 0;
+}
+
+.index_images
+{
+    margin: 40px 0 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap : 150px;
+    flex-wrap: nowrap;
+    color: #ffffff;
+}
+
+.index_images a:nth-child(1) img
+{
+    border-radius: 10px;
+}
+
 .footer_links
 {
     font-size: 18px;
