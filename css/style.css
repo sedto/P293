@@ -1,7 +1,14 @@
 body
 {
     background-color: #000000;
-    font-family: Ioveska Charon Mono, monospace;
+    font-family: "Iosevka Charon Mono", monospace;
+}
+
+main
+{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
 h1,h2,h3,h4,h5,h6
@@ -15,7 +22,6 @@ p
     font-size: 18px;
     color: #cccccc;
     margin: 30px 0 30px 0;
-    font-family: Ioveska Charon;
 }
 
 form p
@@ -23,15 +29,73 @@ form p
     margin: 10px 0 20px 0;
 }
 
+input,
+textarea,
+button
+{
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #111111;
+    border: 1px solid #888888;
+    padding: 10px;
+}
+
+input,
+textarea
+{
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 6px;
+}
+
+textarea
+{
+    resize: vertical;
+}
+
+button
+{
+    padding: 10px 30px;
+    background-color: #000000;
+    border-color: #ffffff;
+    cursor: pointer;
+}
+
+button:hover
+{
+    background-color: #ffffff;
+    color: #000000;
+}
+
+input:focus,
+textarea:focus,
+button:focus
+{
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
 a
 {
     color: #cccccc;
     text-decoration: none;
 }
+
+a:hover,
+a:focus
+{
+    color: #ffffff;
+    text-decoration: underline;
+}
+
 li
 {
     list-style-type: none;
 }
+
 .logo img
 {
     padding: 10px;
@@ -42,18 +106,25 @@ li
     font-size: 18px;
     margin: 40px 0 20px 0;
     border-bottom: 2px solid #ffffff;
-    list-style-type:none;
-    display: block;
-    gap : 30px;
-    flex-wrap: nowrap;
 }
 
 .header_links ul
 {
     display: flex;
     align-items: center;
-    gap : 200px;
-    flex-wrap: nowrap;
+    margin: 0;
+    padding: 0 20px;
+}
+
+.header_links li
+{
+    flex: 1;
+    text-align: center;
+}
+
+.header_links li:first-child
+{
+    flex: 0 0 auto;
 }
 
 .banner
@@ -65,12 +136,11 @@ li
     min-height: 300px;
     padding: 40px 20px;
     text-align: center;
-    background: radial-gradient(ellipse at center, #2b2b2b 0%, #151515 70%, #0a0a0a 100%);
+    background: radial-gradient(ellipse closest-side at center, #2b2b2b 0%, #141414 55%, #000000 100%);
 }
 
 .banner .banner_title
 {
-    font-family: "Iosevka Charon Mono", monospace;
     font-size: 48px;
     color: #e0e0e0;
     margin: 0 0 30px 0;
@@ -85,18 +155,52 @@ li
 
 .index_images
 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
     margin: 40px 0 20px 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap : 150px;
-    flex-wrap: nowrap;
     color: #ffffff;
 }
 
-.index_images a:nth-child(1) img
+figure
 {
+    margin: 0;
+}
+
+.index_images figure
+{
+    text-align: center;
+}
+
+.index_images img
+{
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 10px auto;
     border-radius: 10px;
+}
+
+.about_me_image,
+.knowledge_image,
+.articles_image,
+.travel_image
+{
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 30px auto 10px auto;
+}
+
+main > figure figcaption
+{
+    margin: 0 0 30px 0;
+    font-size: 16px;
+    font-style: italic;
+    text-align: center;
+    color: #cccccc;
 }
 
 .footer_links
@@ -104,10 +208,6 @@ li
     font-size: 18px;
     margin: 20px 0 0 0;
     border-top: 2px solid #ffffff;
-    list-style-type:none;
-    display: block;
-    gap : 30px;
-    flex-wrap: nowrap;
 }
 
 .footer_links ul
@@ -115,38 +215,19 @@ li
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 150px;
-    flex-wrap: nowrap;
-    margin: 0;
+    gap: 20px;
+    width: 75%;
+    margin: 0 auto;
     padding: 20px 0;
 }
 
 .footer_links li
 {
-    flex-shrink: 0;
-    width: 300px;
-    margin: 0 40px;
+    flex: 1;
     text-align: center;
 }
 
 .footer_links p
 {
     margin: 0;
-}
-.page_home .header_links ul
-{
-    gap: 0;                 
-    margin: 0;
-    padding: 0 20px;       
-}
-
-.page_home .header_links li
-{
-    flex: 1;                
-    text-align: center;
-}
-
-.page_home .header_links li:first-child
-{
-    flex: 0 0 auto;
 }
