@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About me – SED</title>
+    <title>Newsletter – SED</title>
     <link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <meta name="robots" content="noindex, nofollow" />
 </head>
 
 <body>
@@ -28,19 +29,24 @@
     </header>
 
     <main>
-        <h1>ABOUT ME</h1>
-
-        <img src="media/ava_800_800.jpg" width="800" height="800" alt="Avatar" class="about_me_image">
+        <h1>NEWSLETTER</h1>
 
         <p>
-            Hi, I'm Sedto. I am a former student of school 42 and I am now
-            studying at ETML. I am passionate about computer science and new
-            technologies. Blockchain and artificial intelligence fascinate me. I
-            also like to learn about life and philosophy and I collect fun facts
-            and other interesting things. I created this blog to put my ideas into
-            words in a clear and organized way. It gives me a simple way to
-            present them and to share them with other people.
+            On this blog I write about ideas and philosophy and technology. I also
+            share short notes on what I learn and stories from my trips. If this
+            interests you then enter your email below and subscribe. The rest is
+            up to you.
         </p>
+
+        <form method="post">
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+            <p>
+                <button type="submit">Subscribe</button>
+            </p>
+        </form>
 
     </main>
 

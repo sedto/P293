@@ -231,3 +231,112 @@ main > figure figcaption
 {
     margin: 0;
 }
+
+/* ---------- Ipad 768px ---------- */
+
+@media (max-width: 768px)
+{
+
+    .header_links
+    {
+        margin: 20px 0;
+    }
+
+    .header_links ul
+    {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 10px;
+        padding: 0 10px 10px 10px;
+    }
+
+    .header_links li:first-child
+    {
+        flex: 0 0 100%;
+    }
+
+    .banner
+    {
+        min-height: 220px;
+    }
+
+    .banner .banner_title
+    {
+        font-size: 36px;
+    }
+
+    .banner .banner_subtitle
+    {
+        font-size: 20px;
+    }
+
+    .footer_links ul
+    {
+        width: 100%;
+    }
+}
+
+/* ---------- Phone 600px ---------- */
+
+@media (max-width: 600px)
+{
+    main
+    {
+        padding: 0 15px;
+    }
+
+    p
+    {
+        font-size: 16px;
+    }
+
+
+    .header_links
+    {
+        font-size: 16px;
+    }
+
+    .header_links li
+    {
+        flex: 0 0 33.33%;
+    }
+
+    .header_links li:first-child
+    {
+        flex: 0 0 100%;
+    }
+
+    
+    .banner
+    {
+        min-height: 160px;
+        padding: 30px 15px;
+    }
+
+    .banner .banner_title
+    {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .banner .banner_subtitle
+    {
+        font-size: 16px;
+    }
+
+    .index_images
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .footer_links ul
+    {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer_links li
+    {
+        flex: none;
+    }
+}
